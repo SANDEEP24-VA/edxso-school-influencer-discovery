@@ -1,0 +1,33 @@
+{
+  "schema_version": "source_registry_v1",
+  "instructions": "Register every candidate data source before intake. Unknown rights MUST remain PENDING_VERIFICATION and never default to APPROVED. Store confidential local source registries in data/eval/real/ (gitignored).",
+  "allowed_rights_statuses": [
+    "PENDING_VERIFICATION",
+    "APPROVED",
+    "REJECTED",
+    "EXPIRED",
+    "REVOKED"
+  ],
+  "sources": [
+    {
+      "source_id": "example_source_pending",
+      "source_name": "Example Institutional Directory (Illustrative Placeholder)",
+      "source_owner": "Owner / Publisher Name",
+      "source_url": "https://example.org/directory",
+      "licence_name": "Explicit Written Permission / Open Licence Name",
+      "licence_url": "https://example.org/licence",
+      "permission_basis": "written_consent | institutional_licence | voluntary_submission",
+      "permission_reference": "Ticket / Agreement / Consent ID",
+      "permission_date": "YYYY-MM-DD",
+      "permitted_ai_processing": false,
+      "permitted_human_annotation": false,
+      "permitted_local_storage": false,
+      "permitted_aggregate_reporting": false,
+      "retention_period": "90 days post-benchmark completion",
+      "revocation_conditions": "Deleted within 7 days upon written owner/participant request",
+      "rights_status": "PENDING_VERIFICATION",
+      "reviewer": "",
+      "verification_timestamp": ""
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": "candidate_intake_v1",
+  "benchmark_dataset_id": "edxso_k12_pilot",
+  "dataset_version": "v2.0.0",
+  "is_synthetic_test_fixture": false,
+  "data_minimization_policy": "Do NOT include phone numbers, personal email addresses, home addresses, photographs, or unrelated personal details.",
+  "candidates": [
+    {
+      "person_id": "pseudonym_001",
+      "query_id": "q01",
+      "search_phrase": "K12 B2B Sales",
+      "professional_role": "",
+      "organisation": "",
+      "professional_summary": "",
+      "relevant_experience": "",
+      "school_sector_evidence": "",
+      "location": null,
+      "source_url": "https://example.org/profile/pseudonym_001",
+      "source_reference": "source_record_id_or_citation",
+      "collection_date": "YYYY-MM-DD",
+      "source_id": "example_source_pending",
+      "provenance_status": "USER_ATTESTED",
+      "rights_status": "PENDING_VERIFICATION"
+    }
+  ]
+}

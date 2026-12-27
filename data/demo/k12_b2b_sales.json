@@ -1,0 +1,182 @@
+{
+  "dataset_label": "SYNTHETIC_DEMO_DATASET",
+  "provenance_status": "SYNTHETIC",
+  "disclosure": "Clearly labelled synthetic demonstration dataset for K12 B2B Sales. Contains no real-world LinkedIn profiles or URLs.",
+  "posts": [
+    {
+      "demo_reference": "demo://post/k12-b2b-01",
+      "real_linkedin_url": null,
+      "provenance_status": "SYNTHETIC",
+      "author_name": "Aarav Mehta (Synthetic Demo)",
+      "published_at": "2026-12-15T09:30:00+00:00",
+      "snippet": "Why K12 B2B Sales cycles stall when vendors pitch features instead of academic outcomes to school principals.",
+      "tags": ["K12 B2B Sales", "School Leadership"],
+      "commenters": [
+        {
+          "provider_person_id": "demo-p-001",
+          "demo_reference": "demo://person/demo-p-001",
+          "real_linkedin_url": null,
+          "provenance_status": "SYNTHETIC",
+          "full_name": "Radhika Nair (Synthetic)",
+          "current_role": "Independent K12 School Consultant",
+          "organisation": "Nair Education Advisory",
+          "location": "Bengaluru, India",
+          "headline": "Former Principal | Advising 14 K12 schools on curriculum & vendor partnerships",
+          "experience_summary": "12 years as CBSE School Principal; now advises multiple K12 school trusts on EdTech procurement."
+        },
+        {
+          "provider_person_id": "demo-p-002",
+          "demo_reference": "demo://person/demo-p-002",
+          "real_linkedin_url": null,
+          "provenance_status": "SYNTHETIC",
+          "full_name": "Vikram Singh (Synthetic)",
+          "current_role": "Enterprise Account Executive",
+          "organisation": "CloudFinOps Corp",
+          "location": "Mumbai, India",
+          "headline": "B2B SaaS Sales for FinTech and Logistics",
+          "experience_summary": "8 years selling cloud infrastructure to banking and logistics enterprises."
+        }
+      ]
+    },
+    {
+      "demo_reference": "demo://post/k12-b2b-02",
+      "real_linkedin_url": null,
+      "provenance_status": "SYNTHETIC",
+      "author_name": "Meera Krishnan (Synthetic Demo)",
+      "published_at": "2026-12-17T11:00:00+00:00",
+      "snippet": "Lessons from scaling K12 B2B Sales across 40+ independent and trust-run schools in Tier-2 cities.",
+      "tags": ["K12 B2B Sales", "Multi-school"],
+      "commenters": [
+        {
+          "provider_person_id": "demo-p-001",
+          "demo_reference": "demo://person/demo-p-001",
+          "real_linkedin_url": null,
+          "provenance_status": "SYNTHETIC",
+          "full_name": "Radhika Nair (Synthetic)",
+          "current_role": "Independent K12 School Consultant",
+          "organisation": "Nair Education Advisory",
+          "location": "Bengaluru, India",
+          "headline": "Former Principal | Advising 14 K12 schools on curriculum & vendor partnerships",
+          "experience_summary": "12 years as CBSE School Principal; now advises multiple K12 school trusts on EdTech procurement."
+        },
+        {
+          "provider_person_id": "demo-p-003",
+          "demo_reference": "demo://person/demo-p-003",
+          "real_linkedin_url": null,
+          "provenance_status": "SYNTHETIC",
+          "full_name": "Sanjay Kapoor (Synthetic)",
+          "current_role": "Managing Trustee & School Founder",
+          "organisation": "Kapoor Vidya Mandir Group",
+          "location": "Pune, India",
+          "headline": "Founder & Trustee of 5 K12 Schools | Education Entrepreneur",
+          "experience_summary": "Founded and operates a 5-school K12 network; evaluates B2B EdTech partners annually."
+        }
+      ]
+    },
+    {
+      "demo_reference": "demo://post/k12-b2b-03",
+      "real_linkedin_url": null,
+      "provenance_status": "SYNTHETIC",
+      "author_name": "Neha Verma (Synthetic Demo)",
+      "published_at": "2026-12-18T14:20:00+00:00",
+      "snippet": "Building trust with school directors and trustees in K12 B2B Sales without cold-calling.",
+      "tags": ["K12 B2B Sales", "Trustees"],
+      "commenters": [
+        {
+          "provider_person_id": "demo-p-003",
+          "demo_reference": "demo://person/demo-p-003",
+          "real_linkedin_url": null,
+          "provenance_status": "SYNTHETIC",
+          "full_name": "Sanjay Kapoor (Synthetic)",
+          "current_role": "Managing Trustee & School Founder",
+          "organisation": "Kapoor Vidya Mandir Group",
+          "location": "Pune, India",
+          "headline": "Founder & Trustee of 5 K12 Schools | Education Entrepreneur",
+          "experience_summary": "Founded and operates a 5-school K12 network; evaluates B2B EdTech partners annually."
+        },
+        {
+          "provider_person_id": "demo-p-004",
+          "demo_reference": "demo://person/demo-p-004",
+          "real_linkedin_url": null,
+          "provenance_status": "SYNTHETIC",
+          "full_name": "Anita Desai (Synthetic)",
+          "current_role": null,
+          "organisation": null,
+          "location": "Delhi, India",
+          "headline": "Education Consultant",
+          "experience_summary": null
+        }
+      ]
+    },
+    {
+      "demo_reference": "demo://post/k12-b2b-04",
+      "real_linkedin_url": null,
+      "provenance_status": "SYNTHETIC",
+      "author_name": "Rohan Kulkarni (Synthetic Demo)",
+      "published_at": "2026-12-20T08:45:00+00:00",
+      "snippet": "How education entrepreneurs can align K12 B2B Sales with NEP implementation goals.",
+      "tags": ["K12 B2B Sales", "NEP"],
+      "commenters": [
+        {
+          "provider_person_id": "demo-p-005",
+          "demo_reference": "demo://person/demo-p-005",
+          "real_linkedin_url": null,
+          "provenance_status": "SYNTHETIC",
+          "full_name": "Priya Sharma (Synthetic)",
+          "current_role": "Co-Founder",
+          "organisation": "EduBridge K12 Ventures",
+          "location": "Hyderabad, India",
+          "headline": "EdTech Founder & School Network Advisor | Connecting K12 Founders with School Directors",
+          "experience_summary": "Built two K12 assessment products; partners with 30+ school directors across Telangana."
+        },
+        {
+          "provider_person_id": null,
+          "demo_reference": "demo://person/ambiguous-kiran-01",
+          "real_linkedin_url": null,
+          "provenance_status": "SYNTHETIC",
+          "full_name": "Kiran Rao (Synthetic)",
+          "current_role": null,
+          "organisation": null,
+          "location": null,
+          "headline": null,
+          "experience_summary": null
+        }
+      ]
+    },
+    {
+      "demo_reference": "demo://post/k12-b2b-05",
+      "real_linkedin_url": null,
+      "provenance_status": "SYNTHETIC",
+      "author_name": "Divya Iyer (Synthetic Demo)",
+      "published_at": "2026-12-22T16:10:00+00:00",
+      "snippet": "Practical playbook for K12 B2B Sales teams partnering with multi-school networks.",
+      "tags": ["K12 B2B Sales", "Partnerships"],
+      "commenters": [
+        {
+          "provider_person_id": "demo-p-005",
+          "demo_reference": "demo://person/demo-p-005",
+          "real_linkedin_url": null,
+          "provenance_status": "SYNTHETIC",
+          "full_name": "Priya Sharma (Synthetic)",
+          "current_role": "Co-Founder",
+          "organisation": "EduBridge K12 Ventures",
+          "location": "Hyderabad, India",
+          "headline": "EdTech Founder & School Network Advisor | Connecting K12 Founders with School Directors",
+          "experience_summary": "Built two K12 assessment products; partners with 30+ school directors across Telangana."
+        },
+        {
+          "provider_person_id": null,
+          "demo_reference": "demo://person/ambiguous-kiran-02",
+          "real_linkedin_url": null,
+          "provenance_status": "SYNTHETIC",
+          "full_name": "Kiran Rao (Synthetic)",
+          "current_role": "School Operations Manager",
+          "organisation": "Horizon Public School",
+          "location": "Chennai, India",
+          "headline": null,
+          "experience_summary": null
+        }
+      ]
+    }
+  ]
+}

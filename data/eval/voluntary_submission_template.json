@@ -1,0 +1,40 @@
+{
+  "schema_version": "voluntary_submission_v1",
+  "submission_mode": "LOCAL_OFFLINE_ONLY",
+  "disclosures": {
+    "purpose": "Evaluating K12 school-network outreach profile ranking for the EDXSO School Influencer Discovery Tool.",
+    "information_collected": [
+      "Pseudonymous person_id",
+      "Professional role and organisation",
+      "Professional summary and relevant experience",
+      "School-sector evidence and optional city/region location",
+      "Permitted public/professional source reference"
+    ],
+    "excluded_personal_data": [
+      "Phone numbers",
+      "Personal email addresses",
+      "Home addresses",
+      "Photographs"
+    ],
+    "local_ai_processing": "Submitted text is evaluated locally using all-MiniLM-L6-v2 embeddings and local Qwen3 structured classification; data is not transmitted to external AI APIs.",
+    "human_annotation": "Profiles are reviewed independently by two human annotators in an AI-blinded workflow to measure ranking quality.",
+    "retention_and_deletion": "Retained locally for up to 90 days for benchmark evaluation, then deleted. Real submissions are excluded from Git and never published.",
+    "deletion_request_instructions": "Participants may request immediate deletion at any time by contacting the project evaluator with their pseudonymous submission ID."
+  },
+  "participant_consent": {
+    "consent_granted": false,
+    "consent_date": "YYYY-MM-DD",
+    "consent_reference": ""
+  },
+  "profile": {
+    "person_id": "",
+    "professional_role": "",
+    "organisation": "",
+    "professional_summary": "",
+    "relevant_experience": "",
+    "school_sector_evidence": "",
+    "location": null,
+    "source_url": null,
+    "source_reference": ""
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "eval_pilot_v2",
+  "benchmark_dataset_id": "edxso_k12_pilot",
+  "dataset_version": "v2.0.0",
+  "instructions": "AI-blinded human annotation template. Grades: 0=NOT_RELEVANT, 1=WEAKLY_RELEVANT, 2=RELEVANT, 3=STRONGLY_RELEVANT, INSUFFICIENT_INFORMATION. Criterion labels: SUPPORTED (requires evidence_refs), NOT_SUPPORTED, NOT_ASSESSABLE.",
+  "criteria_definitions": {
+    "school_leadership_and_ownership": "School leadership and ownership (Principal, Director, Owner, Trustee, Board Member)",
+    "multi_school_consulting_and_advisory": "Multi-school consulting and advisory influence across multiple K12 institutions",
+    "school_decision_maker_relationships": "Direct documented relationships or partnerships with school decision-makers",
+    "education_entrepreneurship": "Education entrepreneurship, founding school networks, or K12 edtech ventures",
+    "k12_b2b_commercial_relevance": "K12 B2B commercial, procurement, or institutional sales relevance",
+    "semantic_relevance": "Overall professional alignment with K12 school-network outreach"
+  },
+  "annotator_id": "",
+  "annotations": []
+}
